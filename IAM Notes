@@ -1,0 +1,32 @@
+# AWS IAM Notes – Day 1
+
+## What I learned today
+
+### IAM Users
+- Created IAM users from root account
+- Assigned permissions using policies
+- Learned not to use root account for daily work
+
+### IAM Roles
+- Roles provide temporary permissions
+- Used when switching between accounts or services
+- No permanent credentials like users
+
+### Switching Roles
+- Switched from root → IAM user → role
+- Used "Switch Role" option in AWS console
+- Helpful for secure access
+
+### AWS STS (Security Token Service)
+- Provides temporary credentials
+- Used for role assumption
+- Improves security by avoiding long-term keys
+
+## Key Takeaways
+- Never use root account for normal tasks
+- Use IAM users for daily work
+- Use roles for temporary access
+- STS provides temporary secure credentials
+
+## Date
+Learning progress log for cloud engineering journey.
